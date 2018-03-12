@@ -1,3 +1,5 @@
+另參考 https://hackmd.io/0P3FM0k2RsCx8X7dflNYJw#
+
 在Openstack新增完volume後記下<volume path>
 ```
 pvcreate /dev/vdb # 新增(該volume path)
