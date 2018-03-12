@@ -1,6 +1,6 @@
-新增完volume後
+在Openstack新增完volume後記下<volume path>
 ```
-pvcreate /dev/vdb # 新增(該volume名稱)
+pvcreate /dev/vdb # 新增(該volume path)
 vgdisplay   # TO GET VG Name
  
 vgextend VG_Name [new_disk_path]
