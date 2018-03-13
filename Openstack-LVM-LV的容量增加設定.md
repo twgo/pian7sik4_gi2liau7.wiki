@@ -5,7 +5,7 @@
 pvcreate /dev/vdb # 新增(該volume path)
 vgdisplay   # TO GET VG Name
  
-vgextend VG_Name [new_disk_path]
+vgextend VG_Name <volume path>
 vgdisplay # Get <Free PE> 
 sudo lvdisplay # Get <LV Path>
 lvresize -l +<Free  PE> <LV Path>
