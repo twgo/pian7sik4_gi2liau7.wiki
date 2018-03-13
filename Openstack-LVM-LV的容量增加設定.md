@@ -2,14 +2,14 @@
 
 在Openstack新增完volume後記下<volume path>
 ```
-pvcreate /dev/vdb # 新增(該volume path)
-vgdisplay   # TO GET VG Name
+sudo pvcreate /dev/vdb # 新增(該volume path)
+sudo vgdisplay   # TO GET <VG Name> <Free PE> 
  
-vgextend VG_Name <volume path>
-vgdisplay # Get <Free PE> 
-sudo lvdisplay # Get <LV Path>
-lvresize -l +<Free  PE> <LV Path>
-resize2fs  <LV Path>
+sudo vgextend <VG_Name> <volume path>
+sudo vgdisplay # Get <Free PE> 
+sudo lvdisplay # Get <LV Path> (/dev/ubuntu-vg/root)
+sudo lvresize -l +<Free  PE> <LV Path>
+sudo resize2fs  <LV Path>
 ``` 
 done!
 
