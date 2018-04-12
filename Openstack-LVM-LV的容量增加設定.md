@@ -1,6 +1,8 @@
 另參考 https://hackmd.io/0P3FM0k2RsCx8X7dflNYJw#
 
-在Openstack新增完volume後記下<volume path>
+在Openstack新增完volume後記下<volume path> 
+
+
 ```
 sudo pvcreate /dev/vdb # 新增(該volume path)
 sudo vgdisplay   # TO GET <VG Name> <Free PE> 
